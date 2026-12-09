@@ -1,0 +1,12 @@
+# Grammar from the seminar (LL(1) parser example)
+# G = ({S, A, B, C, D}, {+, *, a, (, )}, P, S)
+# the productions are numbered (1)..(8) in this order, like in the seminar
+N: S A B C D
+T: + * a ( )
+S: S
+P:
+S -> B A
+A -> + B A | eps
+B -> D C
+C -> * D C | eps
+D -> ( S ) | a

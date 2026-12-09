@@ -1,0 +1,428 @@
+STRING OF PRODUCTIONS (424 productions, leftmost derivation)
+
+1 9 11 12 9 11 13 9 11 14 9 11 13 9 11 15 9 11 13 10 4 16 21 22 30 31 32 36 39 64 37 39 65 37 39 64 38 34 36 39 64 37 39 67 55 57 37 39 64 38 34 36 39 64 37 39 65 37 39 64 38 34 36 39 64 37 39 65 37 39 64 38 34 36 39 64 37 39 65 37 39 64 38 35 25 2 4 16 21 22 30 31 33 25 2 5 17 2 5 17 2 4 16 21 23 24 27 41 67 55 57 25 2 4 16 21 23 24 27 41 65 25 2 4 16 21 23 24 27 41 67 55 57 25 2 4 16 21 23 24 26 40 47 50 53 55 57 62 67 55 57 51 53 55 57 63 67 55 57 52 49 25 2 8 18 19 21 23 25 2 4 16 21 23 24 26 40 47 50 54 47 50 53 55 57 58 64 52 48 50 53 55 57 58 64 52 49 51 53 55 57 60 67 55 57 52 49 25 2 4 16 21 23 24 26 40 47 50 53 55 57 60 65 52 49 24 29 43 44 45 46 25 2 8 18 19 21 23 25 2 5 17 2 4 16 21 23 24 26 40 47 50 53 55 57 60 67 55 57 52 49 25 2 4 16 21 23 24 28 42 25 2 4 16 21 23 24 28 42 25 2 8 18 19 21 23 25 2 4 16 21 23 24 26 40 47 50 53 55 57 61 67 55 57 52 49 25 2 8 18 19 21 23 25 2 7 71 21 23 25 72 6 68 47 50 53 55 57 58 67 55 57 52 49 72 8 18 19 21 23 25 3 70 2 6 68 47 50 53 55 57 62 67 55 57 52 48 50 53 55 57 58 64 52 49 72 8 18 19 21 23 25 3 69 72 6 68 47 50 54 47 50 53 55 57 61 65 51 53 55 57 59 64 52 49 52 48 50 53 55 57 58 64 52 49 72 8 18 19 21 23 25 3 70 3 3 2 8 18 19 21 23 25 3
+
+   1.   1  program -> const_decls statement statements
+   2.   9  const_decls -> const_decl const_decls
+   3.  11  const_decl -> Chimpanzini_Bananini identifier = const_value
+   4.  12  const_value -> string
+   5.   9  const_decls -> const_decl const_decls
+   6.  11  const_decl -> Chimpanzini_Bananini identifier = const_value
+   7.  13  const_value -> number
+   8.   9  const_decls -> const_decl const_decls
+   9.  11  const_decl -> Chimpanzini_Bananini identifier = const_value
+  10.  14  const_value -> SIXSEVEN
+  11.   9  const_decls -> const_decl const_decls
+  12.  11  const_decl -> Chimpanzini_Bananini identifier = const_value
+  13.  13  const_value -> number
+  14.   9  const_decls -> const_decl const_decls
+  15.  11  const_decl -> Chimpanzini_Bananini identifier = const_value
+  16.  15  const_value -> identifier
+  17.   9  const_decls -> const_decl const_decls
+  18.  11  const_decl -> Chimpanzini_Bananini identifier = const_value
+  19.  13  const_value -> number
+  20.  10  const_decls -> eps
+  21.   4  statement -> assignment
+  22.  16  assignment -> identifier = list_expression
+  23.  21  list_expression -> list_base list_ops
+  24.  22  list_base -> list_creation
+  25.  30  list_creation -> Peigengoo ( record_list )
+  26.  31  record_list -> [ record_list_content ]
+  27.  32  record_list_content -> record more_records
+  28.  36  record -> { pair more_pairs }
+  29.  39  pair -> identifier : value
+  30.  64  value -> string
+  31.  37  more_pairs -> , pair more_pairs
+  32.  39  pair -> identifier : value
+  33.  65  value -> number
+  34.  37  more_pairs -> , pair more_pairs
+  35.  39  pair -> identifier : value
+  36.  64  value -> string
+  37.  38  more_pairs -> eps
+  38.  34  more_records -> , record more_records
+  39.  36  record -> { pair more_pairs }
+  40.  39  pair -> identifier : value
+  41.  64  value -> string
+  42.  37  more_pairs -> , pair more_pairs
+  43.  39  pair -> identifier : value
+  44.  67  value -> field_ref
+  45.  55  field_ref -> identifier field_suffix
+  46.  57  field_suffix -> eps
+  47.  37  more_pairs -> , pair more_pairs
+  48.  39  pair -> identifier : value
+  49.  64  value -> string
+  50.  38  more_pairs -> eps
+  51.  34  more_records -> , record more_records
+  52.  36  record -> { pair more_pairs }
+  53.  39  pair -> identifier : value
+  54.  64  value -> string
+  55.  37  more_pairs -> , pair more_pairs
+  56.  39  pair -> identifier : value
+  57.  65  value -> number
+  58.  37  more_pairs -> , pair more_pairs
+  59.  39  pair -> identifier : value
+  60.  64  value -> string
+  61.  38  more_pairs -> eps
+  62.  34  more_records -> , record more_records
+  63.  36  record -> { pair more_pairs }
+  64.  39  pair -> identifier : value
+  65.  64  value -> string
+  66.  37  more_pairs -> , pair more_pairs
+  67.  39  pair -> identifier : value
+  68.  65  value -> number
+  69.  37  more_pairs -> , pair more_pairs
+  70.  39  pair -> identifier : value
+  71.  64  value -> string
+  72.  38  more_pairs -> eps
+  73.  34  more_records -> , record more_records
+  74.  36  record -> { pair more_pairs }
+  75.  39  pair -> identifier : value
+  76.  64  value -> string
+  77.  37  more_pairs -> , pair more_pairs
+  78.  39  pair -> identifier : value
+  79.  65  value -> number
+  80.  37  more_pairs -> , pair more_pairs
+  81.  39  pair -> identifier : value
+  82.  64  value -> string
+  83.  38  more_pairs -> eps
+  84.  35  more_records -> eps
+  85.  25  list_ops -> eps
+  86.   2  statements -> statement statements
+  87.   4  statement -> assignment
+  88.  16  assignment -> identifier = list_expression
+  89.  21  list_expression -> list_base list_ops
+  90.  22  list_base -> list_creation
+  91.  30  list_creation -> Peigengoo ( record_list )
+  92.  31  record_list -> [ record_list_content ]
+  93.  33  record_list_content -> eps
+  94.  25  list_ops -> eps
+  95.   2  statements -> statement statements
+  96.   5  statement -> input_statement
+  97.  17  input_statement -> Tung_Tung_Tung_Sahur identifier
+  98.   2  statements -> statement statements
+  99.   5  statement -> input_statement
+ 100.  17  input_statement -> Tung_Tung_Tung_Sahur identifier
+ 101.   2  statements -> statement statements
+ 102.   4  statement -> assignment
+ 103.  16  assignment -> identifier = list_expression
+ 104.  21  list_expression -> list_base list_ops
+ 105.  23  list_base -> identifier
+ 106.  24  list_ops -> list_op list_ops
+ 107.  27  list_op -> add_op
+ 108.  41  add_op -> + identifier = value
+ 109.  67  value -> field_ref
+ 110.  55  field_ref -> identifier field_suffix
+ 111.  57  field_suffix -> eps
+ 112.  25  list_ops -> eps
+ 113.   2  statements -> statement statements
+ 114.   4  statement -> assignment
+ 115.  16  assignment -> identifier = list_expression
+ 116.  21  list_expression -> list_base list_ops
+ 117.  23  list_base -> identifier
+ 118.  24  list_ops -> list_op list_ops
+ 119.  27  list_op -> add_op
+ 120.  41  add_op -> + identifier = value
+ 121.  65  value -> number
+ 122.  25  list_ops -> eps
+ 123.   2  statements -> statement statements
+ 124.   4  statement -> assignment
+ 125.  16  assignment -> identifier = list_expression
+ 126.  21  list_expression -> list_base list_ops
+ 127.  23  list_base -> identifier
+ 128.  24  list_ops -> list_op list_ops
+ 129.  27  list_op -> add_op
+ 130.  41  add_op -> + identifier = value
+ 131.  67  value -> field_ref
+ 132.  55  field_ref -> identifier field_suffix
+ 133.  57  field_suffix -> eps
+ 134.  25  list_ops -> eps
+ 135.   2  statements -> statement statements
+ 136.   4  statement -> assignment
+ 137.  16  assignment -> identifier = list_expression
+ 138.  21  list_expression -> list_base list_ops
+ 139.  23  list_base -> identifier
+ 140.  24  list_ops -> list_op list_ops
+ 141.  26  list_op -> filter_op
+ 142.  40  filter_op -> Gojo_Satoru condition
+ 143.  47  condition -> and_cond or_rest
+ 144.  50  and_cond -> simple_cond and_rest
+ 145.  53  simple_cond -> field_ref operator value
+ 146.  55  field_ref -> identifier field_suffix
+ 147.  57  field_suffix -> eps
+ 148.  62  operator -> >=
+ 149.  67  value -> field_ref
+ 150.  55  field_ref -> identifier field_suffix
+ 151.  57  field_suffix -> eps
+ 152.  51  and_rest -> Cheese_Rattatino simple_cond and_rest
+ 153.  53  simple_cond -> field_ref operator value
+ 154.  55  field_ref -> identifier field_suffix
+ 155.  57  field_suffix -> eps
+ 156.  63  operator -> <=
+ 157.  67  value -> field_ref
+ 158.  55  field_ref -> identifier field_suffix
+ 159.  57  field_suffix -> eps
+ 160.  52  and_rest -> eps
+ 161.  49  or_rest -> eps
+ 162.  25  list_ops -> eps
+ 163.   2  statements -> statement statements
+ 164.   8  statement -> print_statement
+ 165.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 166.  19  print_arg -> list_expression
+ 167.  21  list_expression -> list_base list_ops
+ 168.  23  list_base -> identifier
+ 169.  25  list_ops -> eps
+ 170.   2  statements -> statement statements
+ 171.   4  statement -> assignment
+ 172.  16  assignment -> identifier = list_expression
+ 173.  21  list_expression -> list_base list_ops
+ 174.  23  list_base -> identifier
+ 175.  24  list_ops -> list_op list_ops
+ 176.  26  list_op -> filter_op
+ 177.  40  filter_op -> Gojo_Satoru condition
+ 178.  47  condition -> and_cond or_rest
+ 179.  50  and_cond -> simple_cond and_rest
+ 180.  54  simple_cond -> ( condition )
+ 181.  47  condition -> and_cond or_rest
+ 182.  50  and_cond -> simple_cond and_rest
+ 183.  53  simple_cond -> field_ref operator value
+ 184.  55  field_ref -> identifier field_suffix
+ 185.  57  field_suffix -> eps
+ 186.  58  operator -> ==
+ 187.  64  value -> string
+ 188.  52  and_rest -> eps
+ 189.  48  or_rest -> Shpioniro_Golubiro and_cond or_rest
+ 190.  50  and_cond -> simple_cond and_rest
+ 191.  53  simple_cond -> field_ref operator value
+ 192.  55  field_ref -> identifier field_suffix
+ 193.  57  field_suffix -> eps
+ 194.  58  operator -> ==
+ 195.  64  value -> string
+ 196.  52  and_rest -> eps
+ 197.  49  or_rest -> eps
+ 198.  51  and_rest -> Cheese_Rattatino simple_cond and_rest
+ 199.  53  simple_cond -> field_ref operator value
+ 200.  55  field_ref -> identifier field_suffix
+ 201.  57  field_suffix -> eps
+ 202.  60  operator -> >
+ 203.  67  value -> field_ref
+ 204.  55  field_ref -> identifier field_suffix
+ 205.  57  field_suffix -> eps
+ 206.  52  and_rest -> eps
+ 207.  49  or_rest -> eps
+ 208.  25  list_ops -> eps
+ 209.   2  statements -> statement statements
+ 210.   4  statement -> assignment
+ 211.  16  assignment -> identifier = list_expression
+ 212.  21  list_expression -> list_base list_ops
+ 213.  23  list_base -> identifier
+ 214.  24  list_ops -> list_op list_ops
+ 215.  26  list_op -> filter_op
+ 216.  40  filter_op -> Gojo_Satoru condition
+ 217.  47  condition -> and_cond or_rest
+ 218.  50  and_cond -> simple_cond and_rest
+ 219.  53  simple_cond -> field_ref operator value
+ 220.  55  field_ref -> identifier field_suffix
+ 221.  57  field_suffix -> eps
+ 222.  60  operator -> >
+ 223.  65  value -> number
+ 224.  52  and_rest -> eps
+ 225.  49  or_rest -> eps
+ 226.  24  list_ops -> list_op list_ops
+ 227.  29  list_op -> select_op
+ 228.  43  select_op -> -> ( identifier_list )
+ 229.  44  identifier_list -> identifier more_identifiers
+ 230.  45  more_identifiers -> , identifier more_identifiers
+ 231.  46  more_identifiers -> eps
+ 232.  25  list_ops -> eps
+ 233.   2  statements -> statement statements
+ 234.   8  statement -> print_statement
+ 235.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 236.  19  print_arg -> list_expression
+ 237.  21  list_expression -> list_base list_ops
+ 238.  23  list_base -> identifier
+ 239.  25  list_ops -> eps
+ 240.   2  statements -> statement statements
+ 241.   5  statement -> input_statement
+ 242.  17  input_statement -> Tung_Tung_Tung_Sahur identifier
+ 243.   2  statements -> statement statements
+ 244.   4  statement -> assignment
+ 245.  16  assignment -> identifier = list_expression
+ 246.  21  list_expression -> list_base list_ops
+ 247.  23  list_base -> identifier
+ 248.  24  list_ops -> list_op list_ops
+ 249.  26  list_op -> filter_op
+ 250.  40  filter_op -> Gojo_Satoru condition
+ 251.  47  condition -> and_cond or_rest
+ 252.  50  and_cond -> simple_cond and_rest
+ 253.  53  simple_cond -> field_ref operator value
+ 254.  55  field_ref -> identifier field_suffix
+ 255.  57  field_suffix -> eps
+ 256.  60  operator -> >
+ 257.  67  value -> field_ref
+ 258.  55  field_ref -> identifier field_suffix
+ 259.  57  field_suffix -> eps
+ 260.  52  and_rest -> eps
+ 261.  49  or_rest -> eps
+ 262.  25  list_ops -> eps
+ 263.   2  statements -> statement statements
+ 264.   4  statement -> assignment
+ 265.  16  assignment -> identifier = list_expression
+ 266.  21  list_expression -> list_base list_ops
+ 267.  23  list_base -> identifier
+ 268.  24  list_ops -> list_op list_ops
+ 269.  28  list_op -> remove_op
+ 270.  42  remove_op -> - identifier
+ 271.  25  list_ops -> eps
+ 272.   2  statements -> statement statements
+ 273.   4  statement -> assignment
+ 274.  16  assignment -> identifier = list_expression
+ 275.  21  list_expression -> list_base list_ops
+ 276.  23  list_base -> identifier
+ 277.  24  list_ops -> list_op list_ops
+ 278.  28  list_op -> remove_op
+ 279.  42  remove_op -> - identifier
+ 280.  25  list_ops -> eps
+ 281.   2  statements -> statement statements
+ 282.   8  statement -> print_statement
+ 283.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 284.  19  print_arg -> list_expression
+ 285.  21  list_expression -> list_base list_ops
+ 286.  23  list_base -> identifier
+ 287.  25  list_ops -> eps
+ 288.   2  statements -> statement statements
+ 289.   4  statement -> assignment
+ 290.  16  assignment -> identifier = list_expression
+ 291.  21  list_expression -> list_base list_ops
+ 292.  23  list_base -> identifier
+ 293.  24  list_ops -> list_op list_ops
+ 294.  26  list_op -> filter_op
+ 295.  40  filter_op -> Gojo_Satoru condition
+ 296.  47  condition -> and_cond or_rest
+ 297.  50  and_cond -> simple_cond and_rest
+ 298.  53  simple_cond -> field_ref operator value
+ 299.  55  field_ref -> identifier field_suffix
+ 300.  57  field_suffix -> eps
+ 301.  61  operator -> <
+ 302.  67  value -> field_ref
+ 303.  55  field_ref -> identifier field_suffix
+ 304.  57  field_suffix -> eps
+ 305.  52  and_rest -> eps
+ 306.  49  or_rest -> eps
+ 307.  25  list_ops -> eps
+ 308.   2  statements -> statement statements
+ 309.   8  statement -> print_statement
+ 310.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 311.  19  print_arg -> list_expression
+ 312.  21  list_expression -> list_base list_ops
+ 313.  23  list_base -> identifier
+ 314.  25  list_ops -> eps
+ 315.   2  statements -> statement statements
+ 316.   7  statement -> for_loop
+ 317.  71  for_loop -> Bombombini_Gusini identifier Trippi_Troppi list_expression statement_block Hipocactus
+ 318.  21  list_expression -> list_base list_ops
+ 319.  23  list_base -> identifier
+ 320.  25  list_ops -> eps
+ 321.  72  statement_block -> statement statements
+ 322.   6  statement -> if_statement
+ 323.  68  if_statement -> Tralalero_Tralala condition statement_block optional_else Hipocactus
+ 324.  47  condition -> and_cond or_rest
+ 325.  50  and_cond -> simple_cond and_rest
+ 326.  53  simple_cond -> field_ref operator value
+ 327.  55  field_ref -> identifier field_suffix
+ 328.  57  field_suffix -> eps
+ 329.  58  operator -> ==
+ 330.  67  value -> field_ref
+ 331.  55  field_ref -> identifier field_suffix
+ 332.  57  field_suffix -> eps
+ 333.  52  and_rest -> eps
+ 334.  49  or_rest -> eps
+ 335.  72  statement_block -> statement statements
+ 336.   8  statement -> print_statement
+ 337.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 338.  19  print_arg -> list_expression
+ 339.  21  list_expression -> list_base list_ops
+ 340.  23  list_base -> identifier
+ 341.  25  list_ops -> eps
+ 342.   3  statements -> eps
+ 343.  70  optional_else -> eps
+ 344.   2  statements -> statement statements
+ 345.   6  statement -> if_statement
+ 346.  68  if_statement -> Tralalero_Tralala condition statement_block optional_else Hipocactus
+ 347.  47  condition -> and_cond or_rest
+ 348.  50  and_cond -> simple_cond and_rest
+ 349.  53  simple_cond -> field_ref operator value
+ 350.  55  field_ref -> identifier field_suffix
+ 351.  57  field_suffix -> eps
+ 352.  62  operator -> >=
+ 353.  67  value -> field_ref
+ 354.  55  field_ref -> identifier field_suffix
+ 355.  57  field_suffix -> eps
+ 356.  52  and_rest -> eps
+ 357.  48  or_rest -> Shpioniro_Golubiro and_cond or_rest
+ 358.  50  and_cond -> simple_cond and_rest
+ 359.  53  simple_cond -> field_ref operator value
+ 360.  55  field_ref -> identifier field_suffix
+ 361.  57  field_suffix -> eps
+ 362.  58  operator -> ==
+ 363.  64  value -> string
+ 364.  52  and_rest -> eps
+ 365.  49  or_rest -> eps
+ 366.  72  statement_block -> statement statements
+ 367.   8  statement -> print_statement
+ 368.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 369.  19  print_arg -> list_expression
+ 370.  21  list_expression -> list_base list_ops
+ 371.  23  list_base -> identifier
+ 372.  25  list_ops -> eps
+ 373.   3  statements -> eps
+ 374.  69  optional_else -> Cappuccino_Assassino statement_block
+ 375.  72  statement_block -> statement statements
+ 376.   6  statement -> if_statement
+ 377.  68  if_statement -> Tralalero_Tralala condition statement_block optional_else Hipocactus
+ 378.  47  condition -> and_cond or_rest
+ 379.  50  and_cond -> simple_cond and_rest
+ 380.  54  simple_cond -> ( condition )
+ 381.  47  condition -> and_cond or_rest
+ 382.  50  and_cond -> simple_cond and_rest
+ 383.  53  simple_cond -> field_ref operator value
+ 384.  55  field_ref -> identifier field_suffix
+ 385.  57  field_suffix -> eps
+ 386.  61  operator -> <
+ 387.  65  value -> number
+ 388.  51  and_rest -> Cheese_Rattatino simple_cond and_rest
+ 389.  53  simple_cond -> field_ref operator value
+ 390.  55  field_ref -> identifier field_suffix
+ 391.  57  field_suffix -> eps
+ 392.  59  operator -> !=
+ 393.  64  value -> string
+ 394.  52  and_rest -> eps
+ 395.  49  or_rest -> eps
+ 396.  52  and_rest -> eps
+ 397.  48  or_rest -> Shpioniro_Golubiro and_cond or_rest
+ 398.  50  and_cond -> simple_cond and_rest
+ 399.  53  simple_cond -> field_ref operator value
+ 400.  55  field_ref -> identifier field_suffix
+ 401.  57  field_suffix -> eps
+ 402.  58  operator -> ==
+ 403.  64  value -> string
+ 404.  52  and_rest -> eps
+ 405.  49  or_rest -> eps
+ 406.  72  statement_block -> statement statements
+ 407.   8  statement -> print_statement
+ 408.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 409.  19  print_arg -> list_expression
+ 410.  21  list_expression -> list_base list_ops
+ 411.  23  list_base -> identifier
+ 412.  25  list_ops -> eps
+ 413.   3  statements -> eps
+ 414.  70  optional_else -> eps
+ 415.   3  statements -> eps
+ 416.   3  statements -> eps
+ 417.   2  statements -> statement statements
+ 418.   8  statement -> print_statement
+ 419.  18  print_statement -> Bombardiro_Crocodilo print_arg
+ 420.  19  print_arg -> list_expression
+ 421.  21  list_expression -> list_base list_ops
+ 422.  23  list_base -> identifier
+ 423.  25  list_ops -> eps
+ 424.   3  statements -> eps

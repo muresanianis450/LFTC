@@ -1,0 +1,1 @@
+No output: the input was rejected (see out/syntax_select_no_parentheses_syntax_errors.txt)

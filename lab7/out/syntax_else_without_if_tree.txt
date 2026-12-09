@@ -1,0 +1,1 @@
+No output: the input was rejected (see out/syntax_else_without_if_syntax_errors.txt)

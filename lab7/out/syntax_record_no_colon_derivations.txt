@@ -1,0 +1,1 @@
+No output: the input was rejected (see out/syntax_record_no_colon_syntax_errors.txt)

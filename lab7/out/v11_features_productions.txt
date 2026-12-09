@@ -1,0 +1,60 @@
+STRING OF PRODUCTIONS (56 productions, leftmost derivation)
+
+1 9 11 12 10 4 16 21 22 30 31 32 36 39 64 37 39 65 38 35 25 2 5 17 2 8 18 20 2 7 71 21 23 25 72 6 68 47 50 53 55 56 60 67 55 57 52 49 72 8 18 20 3 70 3 3
+
+   1.   1  program -> const_decls statement statements
+   2.   9  const_decls -> const_decl const_decls
+   3.  11  const_decl -> Chimpanzini_Bananini identifier = const_value
+   4.  12  const_value -> string
+   5.  10  const_decls -> eps
+   6.   4  statement -> assignment
+   7.  16  assignment -> identifier = list_expression
+   8.  21  list_expression -> list_base list_ops
+   9.  22  list_base -> list_creation
+  10.  30  list_creation -> Peigengoo ( record_list )
+  11.  31  record_list -> [ record_list_content ]
+  12.  32  record_list_content -> record more_records
+  13.  36  record -> { pair more_pairs }
+  14.  39  pair -> identifier : value
+  15.  64  value -> string
+  16.  37  more_pairs -> , pair more_pairs
+  17.  39  pair -> identifier : value
+  18.  65  value -> number
+  19.  38  more_pairs -> eps
+  20.  35  more_records -> eps
+  21.  25  list_ops -> eps
+  22.   2  statements -> statement statements
+  23.   5  statement -> input_statement
+  24.  17  input_statement -> Tung_Tung_Tung_Sahur identifier
+  25.   2  statements -> statement statements
+  26.   8  statement -> print_statement
+  27.  18  print_statement -> Bombardiro_Crocodilo print_arg
+  28.  20  print_arg -> string
+  29.   2  statements -> statement statements
+  30.   7  statement -> for_loop
+  31.  71  for_loop -> Bombombini_Gusini identifier Trippi_Troppi list_expression statement_block Hipocactus
+  32.  21  list_expression -> list_base list_ops
+  33.  23  list_base -> identifier
+  34.  25  list_ops -> eps
+  35.  72  statement_block -> statement statements
+  36.   6  statement -> if_statement
+  37.  68  if_statement -> Tralalero_Tralala condition statement_block optional_else Hipocactus
+  38.  47  condition -> and_cond or_rest
+  39.  50  and_cond -> simple_cond and_rest
+  40.  53  simple_cond -> field_ref operator value
+  41.  55  field_ref -> identifier field_suffix
+  42.  56  field_suffix -> . identifier
+  43.  60  operator -> >
+  44.  67  value -> field_ref
+  45.  55  field_ref -> identifier field_suffix
+  46.  57  field_suffix -> eps
+  47.  52  and_rest -> eps
+  48.  49  or_rest -> eps
+  49.  72  statement_block -> statement statements
+  50.   8  statement -> print_statement
+  51.  18  print_statement -> Bombardiro_Crocodilo print_arg
+  52.  20  print_arg -> string
+  53.   3  statements -> eps
+  54.  70  optional_else -> eps
+  55.   3  statements -> eps
+  56.   3  statements -> eps

@@ -1,0 +1,40 @@
+PRODUCTIONS
+  1. S -> B A
+  2. A -> + B A
+  3. A -> eps
+  4. B -> D C
+  5. C -> * D C
+  6. C -> eps
+  7. D -> ( S )
+  8. D -> a
+
+FIRST
+  FIRST(S) = { (, a }
+  FIRST(A) = { +, eps }
+  FIRST(B) = { (, a }
+  FIRST(C) = { *, eps }
+  FIRST(D) = { (, a }
+
+FOLLOW
+  FOLLOW(S) = { $, ) }
+  FOLLOW(A) = { $, ) }
+  FOLLOW(B) = { $, ), + }
+  FOLLOW(C) = { $, ), + }
+  FOLLOW(D) = { $, ), *, + }
+
+LL(1) TABLE (only the cells that are not empty)
+  M[S, a] = 1   (S -> B A)
+  M[S, (] = 1   (S -> B A)
+  M[A, +] = 2   (A -> + B A)
+  M[A, )] = 3   (A -> eps)
+  M[A, $] = 3   (A -> eps)
+  M[B, a] = 4   (B -> D C)
+  M[B, (] = 4   (B -> D C)
+  M[C, +] = 6   (C -> eps)
+  M[C, *] = 5   (C -> * D C)
+  M[C, )] = 6   (C -> eps)
+  M[C, $] = 6   (C -> eps)
+  M[D, a] = 8   (D -> a)
+  M[D, (] = 7   (D -> ( S ))
+
+CONFLICTS: none, the grammar is LL(1)

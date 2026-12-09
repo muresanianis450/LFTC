@@ -1,0 +1,15 @@
+STRING OF DERIVATIONS (=>(k) means production k was applied)
+
+program
+=>(1) const_decls statement statements
+=>(10) statement statements
+=>(5) input_statement statements
+=>(17) Tung_Tung_Tung_Sahur identifier statements
+=>(2) Tung_Tung_Tung_Sahur identifier statement statements
+=>(8) Tung_Tung_Tung_Sahur identifier print_statement statements
+=>(18) Tung_Tung_Tung_Sahur identifier Bombardiro_Crocodilo print_arg statements
+=>(19) Tung_Tung_Tung_Sahur identifier Bombardiro_Crocodilo list_expression statements
+=>(21) Tung_Tung_Tung_Sahur identifier Bombardiro_Crocodilo list_base list_ops statements
+=>(23) Tung_Tung_Tung_Sahur identifier Bombardiro_Crocodilo identifier list_ops statements
+=>(25) Tung_Tung_Tung_Sahur identifier Bombardiro_Crocodilo identifier statements
+=>(3) Tung_Tung_Tung_Sahur identifier Bombardiro_Crocodilo identifier

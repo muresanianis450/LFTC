@@ -1,0 +1,8 @@
+CODE   TOKEN                    ST_POS
+11     Tung_Tung_Tung_Sahur     -
+0      limit                    0
+5      Tralalero_Tralala        -
+0      limit                    0
+15     ==                       -
+1      5                        1
+7      Hipocactus               -

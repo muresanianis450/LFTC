@@ -1,0 +1,7 @@
+CODE   TOKEN                    ST_POS
+11     Tung_Tung_Tung_Sahur     -
+0      x                        0
+6      Cappuccino_Assassino     -
+10     Bombardiro_Crocodilo     -
+0      x                        0
+7      Hipocactus               -

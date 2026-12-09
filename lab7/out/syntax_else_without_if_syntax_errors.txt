@@ -1,0 +1,1 @@
+Syntax error at PIF line 4, token #3 'Cappuccino_Assassino': expected one of: $

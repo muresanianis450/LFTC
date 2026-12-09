@@ -1,0 +1,66 @@
+# Brainrot DSL - syntactic part of grammar v1.1
+# The productions are in the same order as in lab6/brainrot.y, so production k
+# here is rule k there (1..72). I just removed the < > around the nonterminals.
+#
+# Terminals: identifier, number and string come from the PIF (codes 0 and 1),
+# all the others are the keywords / operators exactly as they are written.
+
+N: program statements statement const_decls const_decl const_value assignment input_statement print_statement print_arg list_expression list_base list_ops list_op list_creation record_list record_list_content more_records record more_pairs pair filter_op add_op remove_op select_op identifier_list more_identifiers condition or_rest and_cond and_rest simple_cond field_ref field_suffix operator value if_statement optional_else for_loop statement_block
+
+T: identifier number string Peigengoo Gojo_Satoru SIXSEVEN Tralalero_Tralala Cappuccino_Assassino Hipocactus Bombombini_Gusini Trippi_Troppi Bombardiro_Crocodilo Tung_Tung_Tung_Sahur Cheese_Rattatino Shpioniro_Golubiro Chimpanzini_Bananini == != > < >= <= = + - -> ( ) [ ] { } , : .
+
+S: program
+
+P:
+# 2.1 program structure                       (productions 1-8)
+program -> const_decls statement statements
+statements -> statement statements | eps
+statement -> assignment | input_statement | if_statement | for_loop | print_statement
+
+# 2.2 constants                               (9-15)
+const_decls -> const_decl const_decls | eps
+const_decl -> Chimpanzini_Bananini identifier = const_value
+const_value -> string | number | SIXSEVEN | identifier
+
+# 2.3 simple statements                       (16-20)
+assignment -> identifier = list_expression
+input_statement -> Tung_Tung_Tung_Sahur identifier
+print_statement -> Bombardiro_Crocodilo print_arg
+print_arg -> list_expression | string
+
+# 2.4 list expressions                        (21-46)
+list_expression -> list_base list_ops
+list_base -> list_creation | identifier
+list_ops -> list_op list_ops | eps
+list_op -> filter_op | add_op | remove_op | select_op
+list_creation -> Peigengoo ( record_list )
+record_list -> [ record_list_content ]
+record_list_content -> record more_records | eps
+more_records -> , record more_records | eps
+record -> { pair more_pairs }
+more_pairs -> , pair more_pairs | eps
+pair -> identifier : value
+filter_op -> Gojo_Satoru condition
+add_op -> + identifier = value
+remove_op -> - identifier
+select_op -> -> ( identifier_list )
+identifier_list -> identifier more_identifiers
+more_identifiers -> , identifier more_identifiers | eps
+
+# 2.5 conditions and values                   (47-67)
+# and (Cheese_Rattatino) binds tighter than or (Shpioniro_Golubiro)
+condition -> and_cond or_rest
+or_rest -> Shpioniro_Golubiro and_cond or_rest | eps
+and_cond -> simple_cond and_rest
+and_rest -> Cheese_Rattatino simple_cond and_rest | eps
+simple_cond -> field_ref operator value | ( condition )
+field_ref -> identifier field_suffix
+field_suffix -> . identifier | eps
+operator -> == | != | > | < | >= | <=
+value -> string | number | SIXSEVEN | field_ref
+
+# 2.6 compound statements                     (68-72)
+if_statement -> Tralalero_Tralala condition statement_block optional_else Hipocactus
+optional_else -> Cappuccino_Assassino statement_block | eps
+for_loop -> Bombombini_Gusini identifier Trippi_Troppi list_expression statement_block Hipocactus
+statement_block -> statement statements

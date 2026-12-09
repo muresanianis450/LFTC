@@ -1,0 +1,1 @@
+Syntax error at PIF line 23, token #22 '50': expected one of: !=, $, ), +, ,, -, ->, ., <, <=, ==, >, >=, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Cheese_Rattatino, Gojo_Satoru, Hipocactus, Shpioniro_Golubiro, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier, }

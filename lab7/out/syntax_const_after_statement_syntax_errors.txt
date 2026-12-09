@@ -1,0 +1,1 @@
+Syntax error at PIF line 9, token #8 'Chimpanzini_Bananini': expected one of: $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier

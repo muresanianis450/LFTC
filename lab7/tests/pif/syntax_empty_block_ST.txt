@@ -1,0 +1,4 @@
+SYMBOL TABLE (hash table, 101 buckets, separate chaining)
+ST_POS  BUCKET  KIND             LEXEME
+0       38      identifier       limit
+1       53      int constant     5

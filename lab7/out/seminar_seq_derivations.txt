@@ -1,0 +1,19 @@
+STRING OF DERIVATIONS (=>(k) means production k was applied)
+
+S
+=>(1) B A
+=>(4) D C A
+=>(8) a C A
+=>(5) a * D C A
+=>(7) a * ( S ) C A
+=>(1) a * ( B A ) C A
+=>(4) a * ( D C A ) C A
+=>(8) a * ( a C A ) C A
+=>(6) a * ( a A ) C A
+=>(2) a * ( a + B A ) C A
+=>(4) a * ( a + D C A ) C A
+=>(8) a * ( a + a C A ) C A
+=>(6) a * ( a + a A ) C A
+=>(3) a * ( a + a ) C A
+=>(6) a * ( a + a ) A
+=>(3) a * ( a + a )

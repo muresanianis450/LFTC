@@ -1,0 +1,14 @@
+CODE   TOKEN                    ST_POS
+0      squad                    0
+21     =                        -
+2      Peigengoo                -
+25     (                        -
+27     [                        -
+28     ]                        -
+26     )                        -
+14     Chimpanzini_Bananini     -
+0      LIMIT                    1
+21     =                        -
+1      30                       2
+10     Bombardiro_Crocodilo     -
+0      squad                    0

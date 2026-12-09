@@ -1,0 +1,1 @@
+No output: the input was rejected (see out/syntax_const_after_statement_syntax_errors.txt)

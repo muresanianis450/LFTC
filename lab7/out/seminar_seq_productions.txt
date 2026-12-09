@@ -1,0 +1,20 @@
+STRING OF PRODUCTIONS (16 productions, leftmost derivation)
+
+1 4 8 5 7 1 4 8 6 2 4 8 6 3 6 3
+
+   1.   1  S -> B A
+   2.   4  B -> D C
+   3.   8  D -> a
+   4.   5  C -> * D C
+   5.   7  D -> ( S )
+   6.   1  S -> B A
+   7.   4  B -> D C
+   8.   8  D -> a
+   9.   6  C -> eps
+  10.   2  A -> + B A
+  11.   4  B -> D C
+  12.   8  D -> a
+  13.   6  C -> eps
+  14.   3  A -> eps
+  15.   6  C -> eps
+  16.   3  A -> eps

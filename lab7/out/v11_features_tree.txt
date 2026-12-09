@@ -1,0 +1,109 @@
+PARSE TREE (0 = no father / no right sibling)
+
+INDEX  INFO                         FATHER  SIBLING
+1      program                      0       0
+2      const_decls                  1       3
+3      statement                    1       4
+4      statements                   1       0
+5      const_decl                   2       6
+6      const_decls                  2       0
+7      Chimpanzini_Bananini         5       8
+8      identifier (LIMIT_TAG)       5       9
+9      =                            5       10
+10     const_value                  5       0
+11     string ("strong")            10      0
+12     eps                          6       0
+13     assignment                   3       0
+14     identifier (squad)           13      15
+15     =                            13      16
+16     list_expression              13      0
+17     list_base                    16      18
+18     list_ops                     16      0
+19     list_creation                17      0
+20     Peigengoo                    19      21
+21     (                            19      22
+22     record_list                  19      23
+23     )                            19      0
+24     [                            22      25
+25     record_list_content          22      26
+26     ]                            22      0
+27     record                       25      28
+28     more_records                 25      0
+29     {                            27      30
+30     pair                         27      31
+31     more_pairs                   27      32
+32     }                            27      0
+33     identifier (name)            30      34
+34     :                            30      35
+35     value                        30      0
+36     string ("Gojo")              35      0
+37     ,                            31      38
+38     pair                         31      39
+39     more_pairs                   31      0
+40     identifier (power)           38      41
+41     :                            38      42
+42     value                        38      0
+43     number (100)                 42      0
+44     eps                          39      0
+45     eps                          28      0
+46     eps                          18      0
+47     statement                    4       48
+48     statements                   4       0
+49     input_statement              47      0
+50     Tung_Tung_Tung_Sahur         49      51
+51     identifier (limit)           49      0
+52     statement                    48      53
+53     statements                   48      0
+54     print_statement              52      0
+55     Bombardiro_Crocodilo         54      56
+56     print_arg                    54      0
+57     string ("Strong fighters")   56      0
+58     statement                    53      59
+59     statements                   53      0
+60     for_loop                     58      0
+61     Bombombini_Gusini            60      62
+62     identifier (s)               60      63
+63     Trippi_Troppi                60      64
+64     list_expression              60      65
+65     statement_block              60      66
+66     Hipocactus                   60      0
+67     list_base                    64      68
+68     list_ops                     64      0
+69     identifier (squad)           67      0
+70     eps                          68      0
+71     statement                    65      72
+72     statements                   65      0
+73     if_statement                 71      0
+74     Tralalero_Tralala            73      75
+75     condition                    73      76
+76     statement_block              73      77
+77     optional_else                73      78
+78     Hipocactus                   73      0
+79     and_cond                     75      80
+80     or_rest                      75      0
+81     simple_cond                  79      82
+82     and_rest                     79      0
+83     field_ref                    81      84
+84     operator                     81      85
+85     value                        81      0
+86     identifier (s)               83      87
+87     field_suffix                 83      0
+88     .                            87      89
+89     identifier (power)           87      0
+90     >                            84      0
+91     field_ref                    85      0
+92     identifier (limit)           91      93
+93     field_suffix                 91      0
+94     eps                          93      0
+95     eps                          82      0
+96     eps                          80      0
+97     statement                    76      98
+98     statements                   76      0
+99     print_statement              97      0
+100    Bombardiro_Crocodilo         99      101
+101    print_arg                    99      0
+102    string ("Strong")            101     0
+103    eps                          98      0
+104    eps                          77      0
+105    eps                          72      0
+106    eps                          59      0

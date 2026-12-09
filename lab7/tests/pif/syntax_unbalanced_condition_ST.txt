@@ -1,0 +1,10 @@
+SYMBOL TABLE (hash table, 101 buckets, separate chaining)
+ST_POS  BUCKET  KIND             LEXEME
+0       37      identifier       squad
+1       13      identifier       name
+2       63      string constant  "Gojo"
+3       52      identifier       power
+4       44      int constant     100
+5       63      identifier       strong
+6       0       int constant     50
+7       4       int constant     90

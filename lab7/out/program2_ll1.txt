@@ -1,0 +1,313 @@
+PRODUCTIONS
+  1. program -> const_decls statement statements
+  2. statements -> statement statements
+  3. statements -> eps
+  4. statement -> assignment
+  5. statement -> input_statement
+  6. statement -> if_statement
+  7. statement -> for_loop
+  8. statement -> print_statement
+  9. const_decls -> const_decl const_decls
+ 10. const_decls -> eps
+ 11. const_decl -> Chimpanzini_Bananini identifier = const_value
+ 12. const_value -> string
+ 13. const_value -> number
+ 14. const_value -> SIXSEVEN
+ 15. const_value -> identifier
+ 16. assignment -> identifier = list_expression
+ 17. input_statement -> Tung_Tung_Tung_Sahur identifier
+ 18. print_statement -> Bombardiro_Crocodilo print_arg
+ 19. print_arg -> list_expression
+ 20. print_arg -> string
+ 21. list_expression -> list_base list_ops
+ 22. list_base -> list_creation
+ 23. list_base -> identifier
+ 24. list_ops -> list_op list_ops
+ 25. list_ops -> eps
+ 26. list_op -> filter_op
+ 27. list_op -> add_op
+ 28. list_op -> remove_op
+ 29. list_op -> select_op
+ 30. list_creation -> Peigengoo ( record_list )
+ 31. record_list -> [ record_list_content ]
+ 32. record_list_content -> record more_records
+ 33. record_list_content -> eps
+ 34. more_records -> , record more_records
+ 35. more_records -> eps
+ 36. record -> { pair more_pairs }
+ 37. more_pairs -> , pair more_pairs
+ 38. more_pairs -> eps
+ 39. pair -> identifier : value
+ 40. filter_op -> Gojo_Satoru condition
+ 41. add_op -> + identifier = value
+ 42. remove_op -> - identifier
+ 43. select_op -> -> ( identifier_list )
+ 44. identifier_list -> identifier more_identifiers
+ 45. more_identifiers -> , identifier more_identifiers
+ 46. more_identifiers -> eps
+ 47. condition -> and_cond or_rest
+ 48. or_rest -> Shpioniro_Golubiro and_cond or_rest
+ 49. or_rest -> eps
+ 50. and_cond -> simple_cond and_rest
+ 51. and_rest -> Cheese_Rattatino simple_cond and_rest
+ 52. and_rest -> eps
+ 53. simple_cond -> field_ref operator value
+ 54. simple_cond -> ( condition )
+ 55. field_ref -> identifier field_suffix
+ 56. field_suffix -> . identifier
+ 57. field_suffix -> eps
+ 58. operator -> ==
+ 59. operator -> !=
+ 60. operator -> >
+ 61. operator -> <
+ 62. operator -> >=
+ 63. operator -> <=
+ 64. value -> string
+ 65. value -> number
+ 66. value -> SIXSEVEN
+ 67. value -> field_ref
+ 68. if_statement -> Tralalero_Tralala condition statement_block optional_else Hipocactus
+ 69. optional_else -> Cappuccino_Assassino statement_block
+ 70. optional_else -> eps
+ 71. for_loop -> Bombombini_Gusini identifier Trippi_Troppi list_expression statement_block Hipocactus
+ 72. statement_block -> statement statements
+
+FIRST
+  FIRST(program) = { Bombardiro_Crocodilo, Bombombini_Gusini, Chimpanzini_Bananini, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FIRST(statements) = { Bombardiro_Crocodilo, Bombombini_Gusini, Tralalero_Tralala, Tung_Tung_Tung_Sahur, eps, identifier }
+  FIRST(statement) = { Bombardiro_Crocodilo, Bombombini_Gusini, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FIRST(const_decls) = { Chimpanzini_Bananini, eps }
+  FIRST(const_decl) = { Chimpanzini_Bananini }
+  FIRST(const_value) = { SIXSEVEN, identifier, number, string }
+  FIRST(assignment) = { identifier }
+  FIRST(input_statement) = { Tung_Tung_Tung_Sahur }
+  FIRST(print_statement) = { Bombardiro_Crocodilo }
+  FIRST(print_arg) = { Peigengoo, identifier, string }
+  FIRST(list_expression) = { Peigengoo, identifier }
+  FIRST(list_base) = { Peigengoo, identifier }
+  FIRST(list_ops) = { +, -, ->, Gojo_Satoru, eps }
+  FIRST(list_op) = { +, -, ->, Gojo_Satoru }
+  FIRST(list_creation) = { Peigengoo }
+  FIRST(record_list) = { [ }
+  FIRST(record_list_content) = { eps, { }
+  FIRST(more_records) = { ,, eps }
+  FIRST(record) = { { }
+  FIRST(more_pairs) = { ,, eps }
+  FIRST(pair) = { identifier }
+  FIRST(filter_op) = { Gojo_Satoru }
+  FIRST(add_op) = { + }
+  FIRST(remove_op) = { - }
+  FIRST(select_op) = { -> }
+  FIRST(identifier_list) = { identifier }
+  FIRST(more_identifiers) = { ,, eps }
+  FIRST(condition) = { (, identifier }
+  FIRST(or_rest) = { Shpioniro_Golubiro, eps }
+  FIRST(and_cond) = { (, identifier }
+  FIRST(and_rest) = { Cheese_Rattatino, eps }
+  FIRST(simple_cond) = { (, identifier }
+  FIRST(field_ref) = { identifier }
+  FIRST(field_suffix) = { ., eps }
+  FIRST(operator) = { !=, <, <=, ==, >, >= }
+  FIRST(value) = { SIXSEVEN, identifier, number, string }
+  FIRST(if_statement) = { Tralalero_Tralala }
+  FIRST(optional_else) = { Cappuccino_Assassino, eps }
+  FIRST(for_loop) = { Bombombini_Gusini }
+  FIRST(statement_block) = { Bombardiro_Crocodilo, Bombombini_Gusini, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+
+FOLLOW
+  FOLLOW(program) = { $ }
+  FOLLOW(statements) = { $, Cappuccino_Assassino, Hipocactus }
+  FOLLOW(statement) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(const_decls) = { Bombardiro_Crocodilo, Bombombini_Gusini, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(const_decl) = { Bombardiro_Crocodilo, Bombombini_Gusini, Chimpanzini_Bananini, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(const_value) = { Bombardiro_Crocodilo, Bombombini_Gusini, Chimpanzini_Bananini, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(assignment) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(input_statement) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(print_statement) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(print_arg) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(list_expression) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(list_base) = { $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(list_ops) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(list_op) = { $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(list_creation) = { $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(record_list) = { ) }
+  FOLLOW(record_list_content) = { ] }
+  FOLLOW(more_records) = { ] }
+  FOLLOW(record) = { ,, ] }
+  FOLLOW(more_pairs) = { } }
+  FOLLOW(pair) = { ,, } }
+  FOLLOW(filter_op) = { $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(add_op) = { $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(remove_op) = { $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(select_op) = { $, +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(identifier_list) = { ) }
+  FOLLOW(more_identifiers) = { ) }
+  FOLLOW(condition) = { $, ), +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(or_rest) = { $, ), +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(and_cond) = { $, ), +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Shpioniro_Golubiro, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(and_rest) = { $, ), +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Gojo_Satoru, Hipocactus, Shpioniro_Golubiro, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(simple_cond) = { $, ), +, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Cheese_Rattatino, Gojo_Satoru, Hipocactus, Shpioniro_Golubiro, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(field_ref) = { !=, $, ), +, ,, -, ->, <, <=, ==, >, >=, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Cheese_Rattatino, Gojo_Satoru, Hipocactus, Shpioniro_Golubiro, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier, } }
+  FOLLOW(field_suffix) = { !=, $, ), +, ,, -, ->, <, <=, ==, >, >=, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Cheese_Rattatino, Gojo_Satoru, Hipocactus, Shpioniro_Golubiro, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier, } }
+  FOLLOW(operator) = { SIXSEVEN, identifier, number, string }
+  FOLLOW(value) = { $, ), +, ,, -, ->, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Cheese_Rattatino, Gojo_Satoru, Hipocactus, Shpioniro_Golubiro, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier, } }
+  FOLLOW(if_statement) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(optional_else) = { Hipocactus }
+  FOLLOW(for_loop) = { $, Bombardiro_Crocodilo, Bombombini_Gusini, Cappuccino_Assassino, Hipocactus, Tralalero_Tralala, Tung_Tung_Tung_Sahur, identifier }
+  FOLLOW(statement_block) = { Cappuccino_Assassino, Hipocactus }
+
+LL(1) TABLE (only the cells that are not empty)
+  M[program, identifier] = 1   (program -> const_decls statement statements)
+  M[program, Tralalero_Tralala] = 1   (program -> const_decls statement statements)
+  M[program, Bombombini_Gusini] = 1   (program -> const_decls statement statements)
+  M[program, Bombardiro_Crocodilo] = 1   (program -> const_decls statement statements)
+  M[program, Tung_Tung_Tung_Sahur] = 1   (program -> const_decls statement statements)
+  M[program, Chimpanzini_Bananini] = 1   (program -> const_decls statement statements)
+  M[statements, identifier] = 2   (statements -> statement statements)
+  M[statements, Tralalero_Tralala] = 2   (statements -> statement statements)
+  M[statements, Cappuccino_Assassino] = 3   (statements -> eps)
+  M[statements, Hipocactus] = 3   (statements -> eps)
+  M[statements, Bombombini_Gusini] = 2   (statements -> statement statements)
+  M[statements, Bombardiro_Crocodilo] = 2   (statements -> statement statements)
+  M[statements, Tung_Tung_Tung_Sahur] = 2   (statements -> statement statements)
+  M[statements, $] = 3   (statements -> eps)
+  M[statement, identifier] = 4   (statement -> assignment)
+  M[statement, Tralalero_Tralala] = 6   (statement -> if_statement)
+  M[statement, Bombombini_Gusini] = 7   (statement -> for_loop)
+  M[statement, Bombardiro_Crocodilo] = 8   (statement -> print_statement)
+  M[statement, Tung_Tung_Tung_Sahur] = 5   (statement -> input_statement)
+  M[const_decls, identifier] = 10   (const_decls -> eps)
+  M[const_decls, Tralalero_Tralala] = 10   (const_decls -> eps)
+  M[const_decls, Bombombini_Gusini] = 10   (const_decls -> eps)
+  M[const_decls, Bombardiro_Crocodilo] = 10   (const_decls -> eps)
+  M[const_decls, Tung_Tung_Tung_Sahur] = 10   (const_decls -> eps)
+  M[const_decls, Chimpanzini_Bananini] = 9   (const_decls -> const_decl const_decls)
+  M[const_decl, Chimpanzini_Bananini] = 11   (const_decl -> Chimpanzini_Bananini identifier = const_value)
+  M[const_value, identifier] = 15   (const_value -> identifier)
+  M[const_value, number] = 13   (const_value -> number)
+  M[const_value, string] = 12   (const_value -> string)
+  M[const_value, SIXSEVEN] = 14   (const_value -> SIXSEVEN)
+  M[assignment, identifier] = 16   (assignment -> identifier = list_expression)
+  M[input_statement, Tung_Tung_Tung_Sahur] = 17   (input_statement -> Tung_Tung_Tung_Sahur identifier)
+  M[print_statement, Bombardiro_Crocodilo] = 18   (print_statement -> Bombardiro_Crocodilo print_arg)
+  M[print_arg, identifier] = 19   (print_arg -> list_expression)
+  M[print_arg, string] = 20   (print_arg -> string)
+  M[print_arg, Peigengoo] = 19   (print_arg -> list_expression)
+  M[list_expression, identifier] = 21   (list_expression -> list_base list_ops)
+  M[list_expression, Peigengoo] = 21   (list_expression -> list_base list_ops)
+  M[list_base, identifier] = 23   (list_base -> identifier)
+  M[list_base, Peigengoo] = 22   (list_base -> list_creation)
+  M[list_ops, identifier] = 25   (list_ops -> eps)
+  M[list_ops, Gojo_Satoru] = 24   (list_ops -> list_op list_ops)
+  M[list_ops, Tralalero_Tralala] = 25   (list_ops -> eps)
+  M[list_ops, Cappuccino_Assassino] = 25   (list_ops -> eps)
+  M[list_ops, Hipocactus] = 25   (list_ops -> eps)
+  M[list_ops, Bombombini_Gusini] = 25   (list_ops -> eps)
+  M[list_ops, Bombardiro_Crocodilo] = 25   (list_ops -> eps)
+  M[list_ops, Tung_Tung_Tung_Sahur] = 25   (list_ops -> eps)
+  M[list_ops, +] = 24   (list_ops -> list_op list_ops)
+  M[list_ops, -] = 24   (list_ops -> list_op list_ops)
+  M[list_ops, ->] = 24   (list_ops -> list_op list_ops)
+  M[list_ops, $] = 25   (list_ops -> eps)
+  M[list_op, Gojo_Satoru] = 26   (list_op -> filter_op)
+  M[list_op, +] = 27   (list_op -> add_op)
+  M[list_op, -] = 28   (list_op -> remove_op)
+  M[list_op, ->] = 29   (list_op -> select_op)
+  M[list_creation, Peigengoo] = 30   (list_creation -> Peigengoo ( record_list ))
+  M[record_list, [] = 31   (record_list -> [ record_list_content ])
+  M[record_list_content, ]] = 33   (record_list_content -> eps)
+  M[record_list_content, {] = 32   (record_list_content -> record more_records)
+  M[more_records, ]] = 35   (more_records -> eps)
+  M[more_records, ,] = 34   (more_records -> , record more_records)
+  M[record, {] = 36   (record -> { pair more_pairs })
+  M[more_pairs, }] = 38   (more_pairs -> eps)
+  M[more_pairs, ,] = 37   (more_pairs -> , pair more_pairs)
+  M[pair, identifier] = 39   (pair -> identifier : value)
+  M[filter_op, Gojo_Satoru] = 40   (filter_op -> Gojo_Satoru condition)
+  M[add_op, +] = 41   (add_op -> + identifier = value)
+  M[remove_op, -] = 42   (remove_op -> - identifier)
+  M[select_op, ->] = 43   (select_op -> -> ( identifier_list ))
+  M[identifier_list, identifier] = 44   (identifier_list -> identifier more_identifiers)
+  M[more_identifiers, )] = 46   (more_identifiers -> eps)
+  M[more_identifiers, ,] = 45   (more_identifiers -> , identifier more_identifiers)
+  M[condition, identifier] = 47   (condition -> and_cond or_rest)
+  M[condition, (] = 47   (condition -> and_cond or_rest)
+  M[or_rest, identifier] = 49   (or_rest -> eps)
+  M[or_rest, Gojo_Satoru] = 49   (or_rest -> eps)
+  M[or_rest, Tralalero_Tralala] = 49   (or_rest -> eps)
+  M[or_rest, Cappuccino_Assassino] = 49   (or_rest -> eps)
+  M[or_rest, Hipocactus] = 49   (or_rest -> eps)
+  M[or_rest, Bombombini_Gusini] = 49   (or_rest -> eps)
+  M[or_rest, Bombardiro_Crocodilo] = 49   (or_rest -> eps)
+  M[or_rest, Tung_Tung_Tung_Sahur] = 49   (or_rest -> eps)
+  M[or_rest, Shpioniro_Golubiro] = 48   (or_rest -> Shpioniro_Golubiro and_cond or_rest)
+  M[or_rest, +] = 49   (or_rest -> eps)
+  M[or_rest, -] = 49   (or_rest -> eps)
+  M[or_rest, ->] = 49   (or_rest -> eps)
+  M[or_rest, )] = 49   (or_rest -> eps)
+  M[or_rest, $] = 49   (or_rest -> eps)
+  M[and_cond, identifier] = 50   (and_cond -> simple_cond and_rest)
+  M[and_cond, (] = 50   (and_cond -> simple_cond and_rest)
+  M[and_rest, identifier] = 52   (and_rest -> eps)
+  M[and_rest, Gojo_Satoru] = 52   (and_rest -> eps)
+  M[and_rest, Tralalero_Tralala] = 52   (and_rest -> eps)
+  M[and_rest, Cappuccino_Assassino] = 52   (and_rest -> eps)
+  M[and_rest, Hipocactus] = 52   (and_rest -> eps)
+  M[and_rest, Bombombini_Gusini] = 52   (and_rest -> eps)
+  M[and_rest, Bombardiro_Crocodilo] = 52   (and_rest -> eps)
+  M[and_rest, Tung_Tung_Tung_Sahur] = 52   (and_rest -> eps)
+  M[and_rest, Cheese_Rattatino] = 51   (and_rest -> Cheese_Rattatino simple_cond and_rest)
+  M[and_rest, Shpioniro_Golubiro] = 52   (and_rest -> eps)
+  M[and_rest, +] = 52   (and_rest -> eps)
+  M[and_rest, -] = 52   (and_rest -> eps)
+  M[and_rest, ->] = 52   (and_rest -> eps)
+  M[and_rest, )] = 52   (and_rest -> eps)
+  M[and_rest, $] = 52   (and_rest -> eps)
+  M[simple_cond, identifier] = 53   (simple_cond -> field_ref operator value)
+  M[simple_cond, (] = 54   (simple_cond -> ( condition ))
+  M[field_ref, identifier] = 55   (field_ref -> identifier field_suffix)
+  M[field_suffix, identifier] = 57   (field_suffix -> eps)
+  M[field_suffix, Gojo_Satoru] = 57   (field_suffix -> eps)
+  M[field_suffix, Tralalero_Tralala] = 57   (field_suffix -> eps)
+  M[field_suffix, Cappuccino_Assassino] = 57   (field_suffix -> eps)
+  M[field_suffix, Hipocactus] = 57   (field_suffix -> eps)
+  M[field_suffix, Bombombini_Gusini] = 57   (field_suffix -> eps)
+  M[field_suffix, Bombardiro_Crocodilo] = 57   (field_suffix -> eps)
+  M[field_suffix, Tung_Tung_Tung_Sahur] = 57   (field_suffix -> eps)
+  M[field_suffix, Cheese_Rattatino] = 57   (field_suffix -> eps)
+  M[field_suffix, Shpioniro_Golubiro] = 57   (field_suffix -> eps)
+  M[field_suffix, ==] = 57   (field_suffix -> eps)
+  M[field_suffix, !=] = 57   (field_suffix -> eps)
+  M[field_suffix, >] = 57   (field_suffix -> eps)
+  M[field_suffix, <] = 57   (field_suffix -> eps)
+  M[field_suffix, >=] = 57   (field_suffix -> eps)
+  M[field_suffix, <=] = 57   (field_suffix -> eps)
+  M[field_suffix, +] = 57   (field_suffix -> eps)
+  M[field_suffix, -] = 57   (field_suffix -> eps)
+  M[field_suffix, ->] = 57   (field_suffix -> eps)
+  M[field_suffix, )] = 57   (field_suffix -> eps)
+  M[field_suffix, }] = 57   (field_suffix -> eps)
+  M[field_suffix, ,] = 57   (field_suffix -> eps)
+  M[field_suffix, .] = 56   (field_suffix -> . identifier)
+  M[field_suffix, $] = 57   (field_suffix -> eps)
+  M[operator, ==] = 58   (operator -> ==)
+  M[operator, !=] = 59   (operator -> !=)
+  M[operator, >] = 60   (operator -> >)
+  M[operator, <] = 61   (operator -> <)
+  M[operator, >=] = 62   (operator -> >=)
+  M[operator, <=] = 63   (operator -> <=)
+  M[value, identifier] = 67   (value -> field_ref)
+  M[value, number] = 65   (value -> number)
+  M[value, string] = 64   (value -> string)
+  M[value, SIXSEVEN] = 66   (value -> SIXSEVEN)
+  M[if_statement, Tralalero_Tralala] = 68   (if_statement -> Tralalero_Tralala condition statement_block optional_else Hipocactus)
+  M[optional_else, Cappuccino_Assassino] = 69   (optional_else -> Cappuccino_Assassino statement_block)
+  M[optional_else, Hipocactus] = 70   (optional_else -> eps)
+  M[for_loop, Bombombini_Gusini] = 71   (for_loop -> Bombombini_Gusini identifier Trippi_Troppi list_expression statement_block Hipocactus)
+  M[statement_block, identifier] = 72   (statement_block -> statement statements)
+  M[statement_block, Tralalero_Tralala] = 72   (statement_block -> statement statements)
+  M[statement_block, Bombombini_Gusini] = 72   (statement_block -> statement statements)
+  M[statement_block, Bombardiro_Crocodilo] = 72   (statement_block -> statement statements)
+  M[statement_block, Tung_Tung_Tung_Sahur] = 72   (statement_block -> statement statements)
+
+CONFLICTS: none, the grammar is LL(1)
